@@ -30,10 +30,10 @@ export default function MetaAdsPage() {
         'Relatórios mensais com custo por lead e ROAS',
       ]}
       results={[
-        { metric: '3x', label: 'Retorno médio sobre investimento' },
-        { metric: '-65%', label: 'Custo por lead otimizado' },
-        { metric: '400', label: 'Clientes em 28 dias (Academia)' },
-        { metric: '200+', label: 'Empresas atendidas' },
+        { metric: 'Facebook', label: 'e Instagram' },
+        { metric: 'Segmentação', label: 'Por região e interesse' },
+        { metric: 'Criativos', label: 'Feitos pela equipe' },
+        { metric: 'Mensal', label: 'Sem fidelidade longa' },
       ]}
       howItWorks={[
         { step: '🎯', title: 'Mapeamento de Público', desc: 'Definimos os perfis de cliente ideal, criamos públicos personalizados e lookalike para maximizar a precisão da segmentação.' },
