@@ -16,6 +16,7 @@ const footerServices = [
   { label: 'Google Meu Negócio Otimizado', href: '/google-meu-negocio' },
   { label: 'Criação de Sites Profissionais', href: '/criacao-de-sites' },
   { label: 'Mídia Exterior — Outdoors e Painéis', href: '/midia-exterior' },
+  { label: 'Painéis outdoor em Lagoa Santa (preços e disponibilidade)', href: 'https://www.vitrine2outdoor.com.br' },
   { label: 'Marketing Digital BH', href: '/#servicos' },
 ]
 
@@ -23,9 +24,8 @@ const footerNav = [
   { label: 'Início', href: '/' },
   { label: 'Serviços', href: '/#servicos' },
   { label: 'Segmentos', href: '/#segmentos' },
-  { label: 'Resultados', href: '/#resultados' },
   { label: 'Como Funciona', href: '/#como-funciona' },
-  { label: 'Depoimentos', href: '/#depoimentos' },
+  { label: 'Diferenciais', href: '/#diferenciais' },
   { label: 'FAQ', href: '/#faq' },
   { label: 'Contato', href: '/#contato' },
 ]
@@ -169,6 +169,12 @@ export default function CTASection() {
               </div>
               <p className="text-[#6B7280] text-sm leading-relaxed mb-4">
                 Agência de marketing digital em Lagoa Santa-MG. Especialistas em tráfego pago, SEO local e mídia exterior.
+              </p>
+              <p className="text-[#6B7280] text-xs mb-3">
+                Também somos:{' '}
+                <a href="https://www.vitrine2outdoor.com.br" className="hover:text-[#10B981] underline">Vitrine2 Outdoor</a>
+                {' · '}
+                <a href="https://vitrine2.com.br" className="hover:text-[#10B981] underline">Vitrine2</a>
               </p>
               <p className="text-[#6B7280] text-xs">
                 CNPJ: JNX Brasil Divulgação LTDA<br />

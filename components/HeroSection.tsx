@@ -1,13 +1,4 @@
-import AnimatedCounter from '@/components/AnimatedCounter'
-
 const WA_LINK = 'https://wa.me/5531996002586?text=Olá!%20Quero%20um%20diagnóstico%20gratuito%20do%20meu%20marketing%20digital.'
-
-const stats = [
-  { value: 200, label: 'Empresas Atendidas', icon: '👥' },
-  { value: 184, label: 'Aumento médio em leads', icon: '📈', suffix: '%' },
-  { value: 5, label: 'Anos de experiência', icon: '⭐' },
-  { value: 98, label: 'Clientes satisfeitos', icon: '✅', suffix: '%' },
-]
 
 export default function HeroSection() {
   return (
@@ -77,19 +68,15 @@ export default function HeroSection() {
             </div>
           </div>
 
-          {/* Right: Stats */}
-          <div className="hidden lg:grid grid-cols-2 gap-6">
-            {stats.map((stat, i) => (
-              <div
-                key={stat.label}
-                className="bg-[#111827]/60 backdrop-blur-sm border border-white/10 rounded-2xl p-6 hover:border-[#10B981]/50 hover:shadow-lg hover:shadow-green-500/10 transition-all duration-300"
-                style={{ animationDelay: `${i * 0.15}s` }}
-              >
-                <div className="text-4xl mb-3" aria-hidden="true">{stat.icon}</div>
-                <AnimatedCounter value={stat.value} suffix={stat.suffix} />
-                <p className="text-[#9CA3AF] text-sm mt-2">{stat.label}</p>
-              </div>
-            ))}
+          {/* Right: highlight */}
+          <div className="hidden lg:flex items-center justify-center">
+            <div className="bg-[#111827]/60 backdrop-blur-sm border border-white/10 rounded-2xl p-8 max-w-sm text-center">
+              <div className="text-5xl mb-4" aria-hidden="true">👥</div>
+              <p className="text-2xl font-bold text-white font-syne leading-snug">
+                Múltiplos negócios e profissionais atendidos
+              </p>
+              <p className="text-[#9CA3AF] text-sm mt-3">Lagoa Santa e região metropolitana de BH</p>
+            </div>
           </div>
         </div>
       </div>

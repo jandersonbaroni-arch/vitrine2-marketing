@@ -30,9 +30,9 @@ export default function GoogleMeuNegocioPage() {
         'Relatório mensal de visualizações, cliques e ligações',
       ]}
       results={[
-        { metric: '3x', label: 'Mais visualizações no Maps' },
-        { metric: '+90%', label: 'Mais ligações geradas' },
-        { metric: 'Top 3', label: 'Posição no pacote local' },
+        { metric: 'Maps', label: 'Presença no Google Maps' },
+        { metric: 'Avaliações', label: 'Gestão e resposta' },
+        { metric: 'Posts', label: 'Perfil sempre atualizado' },
         { metric: 'Grátis', label: 'Tráfego orgânico gerado' },
       ]}
       howItWorks={[

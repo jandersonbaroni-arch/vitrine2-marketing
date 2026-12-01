@@ -2,7 +2,6 @@ import Navbar from '@/components/Navbar'
 import HeroSection from '@/components/HeroSection'
 import ServicesSection from '@/components/ServicesSection'
 import SegmentsSection from '@/components/SegmentsSection'
-import ResultsSection from '@/components/ResultsSection'
 import HowItWorksSection from '@/components/HowItWorksSection'
 import TestimonialsSection from '@/components/TestimonialsSection'
 import FAQSection from '@/components/FAQSection'
@@ -16,7 +15,6 @@ export default function HomePage() {
       <HeroSection />
       <ServicesSection />
       <SegmentsSection />
-      <ResultsSection />
       <HowItWorksSection />
       <TestimonialsSection />
       <FAQSection />

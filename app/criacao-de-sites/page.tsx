@@ -31,9 +31,9 @@ export default function CriacaoDeSitesPage() {
       ]}
       results={[
         { metric: '15 dias', label: 'Prazo de entrega' },
-        { metric: '3x', label: 'Mais leads após o lançamento' },
-        { metric: '95+', label: 'Score no Google PageSpeed' },
-        { metric: '100%', label: 'Indexável pelo Google' },
+        { metric: 'Celular', label: 'Feito para celular e computador' },
+        { metric: 'SEO', label: 'Otimizado para o Google' },
+        { metric: 'WhatsApp', label: 'Contato direto no site' },
       ]}
       howItWorks={[
         { step: '📋', title: 'Briefing', desc: 'Entendemos seu negócio, público e objetivos. Definimos estrutura, páginas necessárias e referências visuais juntos.' },
