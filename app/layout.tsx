@@ -72,7 +72,7 @@ const localBusinessSchema = {
   areaServed: 'Região Metropolitana de Belo Horizonte, Lagoa Santa, Minas Gerais',
   address: {
     '@type': 'PostalAddress',
-    streetAddress: 'Rua Marechal Deodoro da Fonseca, 492, segundo andar',
+    streetAddress: 'Rua Marechal Deodoro da Fonseca, 495, segundo andar',
     addressLocality: 'Lagoa Santa',
     addressRegion: 'MG',
     postalCode: '33400-000',
@@ -83,13 +83,16 @@ const localBusinessSchema = {
   openingHoursSpecification: {
     '@type': 'OpeningHoursSpecification',
     dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
-    opens: '07:30',
+    opens: '08:30',
     closes: '17:30',
   },
   serviceType: ['Google Ads', 'Meta Ads', 'Criação de Sites', 'Mídia Exterior', 'Outdoors', 'Marketing Digital'],
   sameAs: [
     'https://www.instagram.com/vitrine2marketing',
     'https://www.facebook.com/vitrine2marketing',
+    'https://www.vitrine2outdoor.com.br',
+    'https://vitrine2.com.br',
+    'https://maps.google.com/?cid=15922987536531849972',
   ],
   hasOfferCatalog: {
     '@type': 'OfferCatalog',
@@ -120,6 +123,9 @@ const organizationSchema = {
   sameAs: [
     'https://www.instagram.com/vitrine2marketing',
     'https://www.facebook.com/vitrine2marketing',
+    'https://www.vitrine2outdoor.com.br',
+    'https://vitrine2.com.br',
+    'https://maps.google.com/?cid=15922987536531849972',
   ],
 }
 
