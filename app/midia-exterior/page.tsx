@@ -19,6 +19,11 @@ export default function MidiaExteriorPage() {
       color="#F97316"
       title="Mídia Exterior — Outdoors e Mega Painéis"
       subtitle="Visibilidade 24 horas em pontos estratégicos"
+      extraLink={{
+        text: 'Os 18 painéis próprios em Lagoa Santa, com preço, tamanho e disponibilidade de cada ponto, estão no site da Vitrine2 Outdoor:',
+        label: 'ver painéis e preços em vitrine2outdoor.com.br',
+        href: 'https://www.vitrine2outdoor.com.br',
+      }}
       description="Comunicação visual de alto impacto em Lagoa Santa e região metropolitana de Belo Horizonte. Painéis próprios em pontos estratégicos e rede nacional de parceiros. Sua marca visível 24h para quem passa."
       benefits={[
         'Painéis próprios em Lagoa Santa e Região Metropolitana de BH',
@@ -31,8 +36,8 @@ export default function MidiaExteriorPage() {
       ]}
       results={[
         { metric: '24h', label: 'Visibilidade por dia' },
-        { metric: '200k+', label: 'Impressões/mês por painel' },
-        { metric: 'Próprios', label: 'Painéis em Lagoa Santa' },
+        { metric: '18', label: 'Painéis próprios em Lagoa Santa' },
+        { metric: 'R$ 750', label: 'A partir de, por mês' },
         { metric: 'Nacional', label: 'Rede de parceiros' },
       ]}
       howItWorks={[
