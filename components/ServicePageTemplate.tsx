@@ -18,10 +18,11 @@ export interface ServicePageProps {
   howItWorks: { step: string; title: string; desc: string }[]
   results: { metric: string; label: string }[]
   faqOverride?: boolean
+  extraLink?: { href: string; label: string; text: string }
 }
 
 export default function ServicePageTemplate({
-  emoji, title, subtitle, description, color, benefits, howItWorks, results,
+  emoji, title, subtitle, description, color, benefits, howItWorks, results, extraLink,
 }: ServicePageProps) {
   return (
     <main>
@@ -47,6 +48,14 @@ export default function ServicePageTemplate({
             </h1>
             <p className="text-xl text-[#D1D5DB] mb-4 font-semibold">{subtitle}</p>
             <p className="text-[#9CA3AF] text-lg leading-relaxed mb-8">{description}</p>
+            {extraLink && (
+              <p className="text-[#D1D5DB] text-base leading-relaxed mb-8">
+                {extraLink.text}{' '}
+                <a href={extraLink.href} className="font-semibold underline" style={{ color }}>
+                  {extraLink.label}
+                </a>
+              </p>
+            )}
             <a
               href={WA_LINK}
               target="_blank"
