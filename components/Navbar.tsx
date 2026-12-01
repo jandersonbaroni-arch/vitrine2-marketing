@@ -8,7 +8,6 @@ import Image from 'next/image'
 const navLinks = [
   { label: 'Serviços', href: '/#servicos' },
   { label: 'Segmentos', href: '/#segmentos' },
-  { label: 'Resultados', href: '/#resultados' },
   { label: 'Como Funciona', href: '/#como-funciona' },
   { label: 'FAQ', href: '/#faq' },
 ]
