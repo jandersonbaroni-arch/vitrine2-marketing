@@ -30,10 +30,10 @@ export default function GoogleAdsPage() {
         'Acesso completo à sua conta Google Ads',
       ]}
       results={[
-        { metric: '+184%', label: 'Aumento médio em leads' },
-        { metric: '48h', label: 'Para ver os primeiros resultados' },
-        { metric: '72%', label: 'Redução no custo por lead' },
-        { metric: '200+', label: 'Empresas atendidas' },
+        { metric: 'Leads', label: 'Foco em contatos qualificados' },
+        { metric: '7 dias', label: 'Para a campanha entrar no ar' },
+        { metric: 'Relatórios', label: 'Acompanhamento do investimento' },
+        { metric: 'Mensal', label: 'Sem fidelidade longa' },
       ]}
       howItWorks={[
         { step: '📞', title: 'Diagnóstico', desc: 'Analisamos seu negócio, concorrentes e oportunidades de palavras-chave. Estimamos o potencial de leads e custo por aquisição.' },
